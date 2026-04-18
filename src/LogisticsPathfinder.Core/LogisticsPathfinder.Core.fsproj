@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>LogisticsPathfinder.Core</RootNamespace>
+    <AssemblyName>LogisticsPathfinder.Core</AssemblyName>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Domain.fs" />
+    <Compile Include="Network.fs" />
+    <Compile Include="Geo.fs" />
+    <Compile Include="Dijkstra.fs" />
+    <Compile Include="AStar.fs" />
+    <Compile Include="Yen.fs" />
+    <Compile Include="RouteSolver.fs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FSharp.Core" Version="8.0.100" />
+  </ItemGroup>
+
+</Project>

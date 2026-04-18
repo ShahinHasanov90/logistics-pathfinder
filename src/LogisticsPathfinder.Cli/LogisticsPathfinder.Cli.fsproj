@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>LogisticsPathfinder.Cli</RootNamespace>
+    <AssemblyName>LogisticsPathfinder.Cli</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="SampleNetwork.fs" />
+    <Compile Include="Program.fs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\LogisticsPathfinder.Core\LogisticsPathfinder.Core.fsproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FSharp.Core" Version="8.0.100" />
+  </ItemGroup>
+
+</Project>
